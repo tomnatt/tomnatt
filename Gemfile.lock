@@ -1,3 +1,10 @@
+GIT
+  remote: https://github.com/tomnatt/mina.git
+  revision: 7d17bd0ffc2e78ca4716015c88a056a884d4f12d
+  specs:
+    mina (2.0.0)
+      rake
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -54,8 +61,6 @@ GEM
       rb-inotify (~> 0.9, >= 0.9.10)
     logger (1.7.0)
     mercenary (0.4.0)
-    mina (1.2.5)
-      rake
     ostruct (0.6.3)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
@@ -84,7 +89,7 @@ DEPENDENCIES
   csv
   jekyll
   logger
-  mina
+  mina!
   ostruct
   rake
 
